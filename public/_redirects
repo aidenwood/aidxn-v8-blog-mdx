@@ -1,0 +1,19 @@
+# blog.aidxn.com is a decommissioned legacy blog — every real post now lives
+# (or has a real equivalent) on aidxn.com. Redirecting instead of leaving this
+# live consolidates the ~3,000 impressions/quarter Google still sends here
+# (0 clicks — position 30-70 across the board) onto the domain that can
+# actually convert them. See velocity-x-stock's docs/seo-research-2026-04.md
+# ("The blog.aidxn.com Problem") and MAJOR-PLAN.md item S8 — diagnosed
+# 2026-04, fixed 2026-09-25.
+#
+# The one post carrying real search volume (2,820 impressions/quarter) gets
+# its specific, confirmed replacement. Everything else falls through to the
+# live blog index rather than a dead end.
+
+# Every listed path already has a real generated page in this build (it's a
+# live, un-emptied Astro site) — the `!` forcing flag is required on each or
+# Netlify serves the real static file instead of following the redirect.
+/posts/conversion-focused-design/  https://aidxn.com/web-design/conversion-focused/  301!
+/posts/*                           https://aidxn.com/blog/                            301!
+/                                   https://aidxn.com/                                 301!
+/*                                  https://aidxn.com/                                 301!

@@ -1,3 +1,26 @@
+<!-- toc:start -->
+<details open>
+<summary><strong>Contents</strong></summary>
+
+- [Table Of Contents](#table-of-contents)
+- [Key Features](#key-features)
+- [Demo 💻](#demo-)
+- [Quick start](#quick-start)
+- [Preview](#preview)
+- [Commands](#commands)
+- [Configure](#configure)
+- [Adding posts](#adding-posts)
+  - [Frontmatter](#frontmatter)
+- [Pagefind search](#pagefind-search)
+- [Analytics](#analytics)
+- [View Transitions](#view-transitions)
+- [Deploy](#deploy)
+- [Acknowledgment](#acknowledgment)
+- [License](#license)
+
+</details>
+<!-- toc:end -->
+
 <div align="center">
   <img alt="Astro Cactus logo" src="https://github.com/chrismwilliams/astro-theme-cactus/assets/12715988/85aa0d3c-ef6a-44e2-954d-ef035b4f4315" width="70" />
 </div>
